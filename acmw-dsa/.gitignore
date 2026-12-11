@@ -1,0 +1,8 @@
+*.class
+*.out
+*.exe
+a.out
+__pycache__/
+.vscode/
+.idea/
+.DS_Store

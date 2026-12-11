@@ -1,0 +1,2 @@
+# Optional: extra GitHub usernames to include in the weekly report (one per line).
+# Anyone who submitted Week 0 is added automatically, so you can leave this empty.

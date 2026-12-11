@@ -1,0 +1,16 @@
+name: Weekly report
+
+on:
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Week number (e.g. 1)"
+        required: true
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build report
+        run: python3 scripts/weekly_report.py "${{ github.event.inputs.week }}" >> "$GITHUB_STEP_SUMMARY"
